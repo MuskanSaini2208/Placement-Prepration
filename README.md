@@ -23,4 +23,11 @@ I'm using this repository to:
 - Build consistency
 - Organize my notes and resources
 - Document projects and learning
-- Reflect on my journey and improvements
+- Reflect on my journey and 
+
+
+
+"It does not matter how slowly you go as long as you do not stop."
+— Confucius
+
+
