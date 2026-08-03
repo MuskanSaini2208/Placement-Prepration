@@ -27,6 +27,6 @@ I'm using this repository to:
 
 
 ✨ "It does not matter how slowly you go as long as you do not stop."
-    — Confucius
+        - Confucius
 
 
